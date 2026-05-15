@@ -1,0 +1,81 @@
+*{
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    color: white;
+}
+
+.container{
+    text-align: center;
+    background: rgba(255, 255, 255,0.1);
+    padding: 30px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+h1{
+    margin-bottom: 10px;
+}
+.mode button{
+    padding: 8px 15px;
+    border: none;
+    border-radius: 8px;
+    margin: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.mode .active{
+    background: #00e0ff;
+    color: black;
+}
+
+#status{
+    margin: 15px 0;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.board{
+    display: grid;
+    grid-template-columns: repeat(3,100px);
+    grid-gap: 10px;
+    justify-content: center;
+    margin: 20px auto;
+}
+
+.cell{
+    width: 100px;
+    height: 100px;
+    background: white;
+    color: #333;
+    font-size: 40px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.cell:hover{
+    transform: scale(1.05);
+}
+
+#restartBtn{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #00e0ff;
+    font-weight: bold;
+    cursor: pointer;
+}
